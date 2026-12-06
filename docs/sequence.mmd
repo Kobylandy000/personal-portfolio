@@ -1,0 +1,45 @@
+sequenceDiagram
+    actor V as Visitor
+    participant B as Browser
+    participant H as InfinityFree (planned hosting)
+    participant J as main.js
+    participant T as translations.js
+    participant D as HTML DOM and metadata
+    V->>B: Open portfolio URL
+    B->>H: Request index.html
+    H-->>B: Return default Kazakh HTML
+    B->>H: Request CSS and JS files
+    H-->>B: Return static assets
+    B->>D: Parse HTML and apply CSS
+    alt JavaScript available
+        B->>J: Initialize after HTML parsing
+        J->>T: Read Kazakh translations
+        T-->>J: Return content and metadata
+        J->>D: Update text, title, description and lang
+        J->>D: Enable language controls and mobile menu
+        J->>D: Show unavailable GitHub state if URL absent
+    else JavaScript disabled or unavailable
+        Note over B,D: Default Kazakh content and anchors remain visible
+    end
+    B-->>V: Display website
+    opt Mobile with JavaScript enabled
+        V->>B: Open navigation menu
+        B->>J: Menu click
+        J->>D: Show navigation and update expanded state
+    end
+    V->>B: Select section anchor
+    opt Enhanced mobile navigation
+        B->>J: Navigation click
+        J->>D: Focus target section and close menu
+    end
+    B->>D: Find section by stable anchor ID
+    B-->>V: Scroll to target section
+    opt JavaScript available
+        V->>B: Select Russian, English or Kazakh
+        B->>J: Language click
+        J->>T: Read selected language
+        T-->>J: Return translation dictionary
+        J->>D: Update content and accessible labels
+        J->>D: Update title, meta description, lang and pressed state
+        B-->>V: Show localized page without reload
+    end

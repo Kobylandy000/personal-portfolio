@@ -1,0 +1,29 @@
+flowchart TB
+    V(["Visitor"]) -->|Interaction| B["CMP-07 Web Browser"]
+    subgraph HOST["CMP-08 InfinityFree — planned hosting"]
+        H["Static website files"]
+    end
+    subgraph CLIENT["Client-side website"]
+        HTML["«component» CMP-01 HTML — index.html"]
+        CSS["«component» CMP-02 CSS — css/style.css"]
+        JS["«component» CMP-03 JS — js/main.js"]
+        TD["«component» CMP-04 Translations — js/translations.js"]
+        DOM["«component» CMP-05 DOM and metadata"]
+        UI["«component» CMP-06 User Interface"]
+        HTML -->|Default Kazakh and anchors| DOM
+        CSS -->|Layout and style| UI
+        JS -->|Reads local translations| TD
+        JS -->|Updates content, metadata and controls| DOM
+        DOM -->|Renders page| UI
+        UI -->|Language and menu events| JS
+        UI -->|Native anchors| DOM
+    end
+    B <-->|HTTPS after launch| H
+    H -.->|Static file delivery| HTML
+    H -.-> CSS
+    H -.-> JS
+    H -.-> TD
+    B --> HTML
+    B --> UI
+    UI -.->|Only after URL verification| GH["CMP-10 GitHub Profile — URL pending"]
+    REPO["CMP-09 GitHub Repository — planned"] -.->|Manual deployment| H

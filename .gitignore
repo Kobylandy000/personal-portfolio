@@ -1,0 +1,30 @@
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
+
+# Local secrets and configuration
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.*
+secrets.*
+
+# Private academic records (never commit or deploy)
+private/
+docs/private/
+docs/checkpoint-log.md
+docs/teacher-feedback*
+
+# Local tooling outputs
+__pycache__/
+node_modules/
+coverage/
+*.log
+*.zip

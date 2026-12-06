@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Bekmurat Kobylan Kumisbekuly">
+  <meta name="description" content="ҚБТУ-дың «Ақпараттық жүйелер» мамандығы студентінің жеке портфолиосы. Білімі, бағдарламалау дағдылары және Java Backend әзірлеушісі болу мақсаты.">
+  <title>Bekmurat Kobylan Kumisbekuly — Жеке портфолио</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/translations.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a data-i18n="ui.skip" class="skip-link" href="#main-content">Негізгі мазмұнға өту</a>
+  <header class="site-header" id="site-header">
+    <div class="container header-layout">
+      <a data-i18n="footer.portfolio" class="brand" href="#home">Жеке портфолио</a>
+      <div class="language-switcher" id="language-switcher" role="group" aria-labelledby="language-label" hidden>
+        <span data-i18n="ui.language" id="language-label" class="visually-hidden">Тілді таңдаңыз</span>
+        <button data-i18n="language.kk" type="button" data-language="kk" lang="kk" aria-pressed="true">Қазақша</button>
+        <button data-i18n="language.ru" type="button" data-language="ru" lang="ru" aria-pressed="false">Русский</button>
+        <button data-i18n="language.en" type="button" data-language="en" lang="en" aria-pressed="false">English</button>
+      </div>
+      <button type="button" id="menu-toggle" class="menu-toggle" aria-controls="site-nav" aria-expanded="false" hidden>
+        <span class="menu-icon" aria-hidden="true"></span>
+        <span data-i18n="ui.openMenu" id="menu-label">Мәзірді ашу</span>
+      </button>
+      <nav id="site-nav" aria-label="Мәзір" data-i18n-aria-label="ui.menu">
+        <ul class="nav-list">
+          <li><a data-i18n="nav.home" href="#home">Басты бет</a></li>
+          <li><a data-i18n="nav.about" href="#about">Мен туралы</a></li>
+          <li><a data-i18n="nav.education" href="#education">Білім</a></li>
+          <li><a data-i18n="nav.skills" href="#skills">Дағдылар</a></li>
+          <li><a data-i18n="nav.subjects" href="#subjects">Аяқталған пәндер</a></li>
+          <li><a data-i18n="nav.evidence" href="#evidence">Оқу тәжірибесі</a></li>
+          <li><a data-i18n="nav.achievements" href="#achievements">Жетістіктер</a></li>
+          <li><a data-i18n="nav.hobbies" href="#hobbies">Қызығушылықтар</a></li>
+          <li><a data-i18n="nav.contact" href="#contact">Байланыс</a></li>
+          <li><a data-i18n="nav.privacy" href="#privacy">Құпиялылық</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container page-content" tabindex="-1">
+    <section id="home" class="hero" aria-labelledby="home-heading" tabindex="-1">
+      <div class="hero-inner">
+        <p data-i18n="footer.portfolio" class="eyebrow">Жеке портфолио</p>
+        <h1 data-i18n="home.name" id="home-heading">Bekmurat Kobylan Kumisbekuly</h1>
+        <p data-i18n="home.intro" class="hero-intro">Сәлем! Мен ҚБТУ-дың «Ақпараттық жүйелер» мамандығы бойынша 3-курс студентімін. Мен бағдарламалауды үйреніп жүрмін.</p>
+        <p data-i18n="home.goal" class="career-goal">Менің кәсіби мақсатым — Java Backend әзірлеушісі болу.</p>
+        <div class="hero-actions">
+          <a data-i18n="nav.education" class="button button-primary" href="#education">Білім</a>
+          <a data-i18n="nav.contact" class="button button-outline" href="#contact">Байланыс</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="panel about-panel" aria-labelledby="about-heading" tabindex="-1">
+      <h2 data-i18n="nav.about" id="about-heading">Мен туралы</h2>
+      <p data-i18n="about.description">Менің атым — Bekmurat Kobylan Kumisbekuly. Мен ҚБТУ-да «Ақпараттық жүйелер» мамандығы бойынша оқимын. Java, C++ және Python бағдарламалау тілдерін үйреніп жүрмін. Болашақта Java Backend әзірлеушісі болғым келеді.</p>
+      <p data-i18n="career.description" class="accent-note">Менің мақсатым — Java Backend әзірлеушісі болу және бағдарламалау дағдыларымды дамыту.</p>
+    </section>
+
+    <div class="pair-grid">
+      <section id="education" class="panel" aria-labelledby="education-heading" tabindex="-1">
+        <h2 data-i18n="nav.education" id="education-heading">Білім</h2>
+        <ul class="fact-list">
+          <li data-i18n="education.university">Университет: ҚБТУ</li>
+          <li data-i18n="education.major">Мамандығы: Ақпараттық жүйелер</li>
+          <li data-i18n="education.year">Оқу курсы: 3-курс</li>
+          <li data-i18n="education.school">Бұрынғы мектебім: №222 мектеп</li>
+        </ul>
+      </section>
+      <section id="skills" class="panel" aria-labelledby="skills-heading" tabindex="-1">
+        <h2 data-i18n="nav.skills" id="skills-heading">Дағдылар</h2>
+        <ul class="skill-list">
+          <li data-i18n="skills.java">Java — базалық деңгей</li>
+          <li data-i18n="skills.cpp">C++ — базалық деңгей</li>
+          <li data-i18n="skills.python">Python — базалық деңгей</li>
+        </ul>
+        <p data-i18n="skills.description" class="muted">Мен бағдарламалау дағдыларымды дамытудамын.</p>
+      </section>
+    </div>
+
+    <section id="subjects" class="panel subjects-panel" aria-labelledby="subjects-heading" tabindex="-1">
+      <h2 data-i18n="nav.subjects" id="subjects-heading">Аяқталған пәндер</h2>
+      <div class="subject-grid">
+          <article class="subject-card">
+            <h3>PP1</h3>
+            <p data-i18n="subjects.pp1">Бағдарламалау принциптері 1. Бағдарламалау негіздері және қарапайым есептерді шешу.</p>
+          </article>
+          <article class="subject-card">
+            <h3>PP2</h3>
+            <p data-i18n="subjects.pp2">Бағдарламалау принциптері 2. Бағдарламалау білімін әрі қарай дамыту және практикалық тапсырмалармен жұмыс.</p>
+          </article>
+          <article class="subject-card">
+            <h3>ADS</h3>
+            <p data-i18n="subjects.ads">Алгоритмдер және деректер құрылымдары. Алгоритмдер, деректерді ұйымдастыру және есептерді шешу негіздері.</p>
+          </article>
+      </div>
+    </section>
+
+    <section id="evidence" class="panel evidence-panel" aria-labelledby="evidence-heading" tabindex="-1">
+      <h2 data-i18n="nav.evidence" id="evidence-heading">Оқу тәжірибесі</h2>
+      <p data-i18n="evidence.description">Мен PP1, PP2 және ADS пәндерін аяқтадым. Бұл пәндер менің бағдарламалау бойынша білім алу тәжірибемнің бір бөлігі.</p>
+      <ul class="course-tags" aria-label="Аяқталған пәндер" data-i18n-aria-label="nav.subjects">
+        <li>PP1</li><li>PP2</li><li>ADS</li>
+      </ul>
+    </section>
+
+    <div class="pair-grid">
+      <section id="achievements" class="panel" aria-labelledby="achievements-heading" tabindex="-1">
+        <h2 data-i18n="nav.achievements" id="achievements-heading">Жетістіктер</h2>
+        <p data-i18n="achievements.description">Жетістігім — ҚБТУ оқу гранты.</p>
+      </section>
+      <section id="hobbies" class="panel" aria-labelledby="hobbies-heading" tabindex="-1">
+        <h2 data-i18n="nav.hobbies" id="hobbies-heading">Қызығушылықтар</h2>
+        <p data-i18n="hobbies.description">Менің қызығушылықтарым — футбол және серуендеу.</p>
+      </section>
+    </div>
+
+    <div class="pair-grid final-grid">
+      <section id="contact" class="panel" aria-labelledby="contact-heading" tabindex="-1">
+        <h2 data-i18n="nav.contact" id="contact-heading">Байланыс</h2>
+        <p data-i18n="contact.description" data-github-available>Кәсіби байланыс үшін менің GitHub профилімді пайдалана аласыз.</p>
+        <p data-i18n="contact.pending" class="pending-note" data-github-pending hidden>GitHub сілтемесі әлі берілген жоқ</p>
+        <a data-i18n="contact.link" class="button button-primary" data-github-link href="https://github.com/Kobylandy000">GitHub профилімді ашу</a>
+      </section>
+      <section id="privacy" class="panel" aria-labelledby="privacy-heading" tabindex="-1">
+        <h2 data-i18n="nav.privacy" id="privacy-heading">Құпиялылық</h2>
+        <p data-i18n="privacy.statement">Бұл сайт келушілерден жеке деректерді сұрамайды. Мен аналитика немесе бақылау құралдарын қолданбаймын. Хостинг провайдері және GitHub өздерінің құпиялылық саясатына сәйкес техникалық деректерді өңдеуі мүмкін.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-layout">
+      <div>
+        <p data-i18n="footer.copyright" class="copyright">© Bekmurat Kobylan Kumisbekuly</p>
+        <p data-i18n="footer.portfolio" class="footer-description">Жеке портфолио</p>
+      </div>
+      <div class="footer-links">
+        <span data-i18n="contact.pending" data-github-pending class="muted" hidden>GitHub сілтемесі әлі берілген жоқ</span>
+        <a data-i18n="footer.github" data-github-link href="https://github.com/Kobylandy000">GitHub профилі</a>
+        <a data-i18n="footer.privacy" href="#privacy">Құпиялылық</a>
+        <a data-i18n="ui.top" href="#home">Жоғарыға қайту</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
