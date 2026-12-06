@@ -7,21 +7,22 @@
   <meta name="description" content="ҚБТУ-дың «Ақпараттық жүйелер» мамандығы студентінің жеке портфолиосы. Білімі, бағдарламалау дағдылары және Java Backend әзірлеушісі болу мақсаты.">
   <title>Bekmurat Kobylan Kumisbekuly — Жеке портфолио</title>
   <link rel="stylesheet" href="css/style.css">
-  <script src="js/translations.js" defer></script>
-  <script src="js/main.js" defer></script>
+  <!-- Small local scripts intentionally run before the body is parsed. -->
+  <script src="js/translations.js"></script>
+  <script src="js/main.js"></script>
 </head>
 <body>
   <a data-i18n="ui.skip" class="skip-link" href="#main-content">Негізгі мазмұнға өту</a>
   <header class="site-header" id="site-header">
     <div class="container header-layout">
       <a data-i18n="footer.portfolio" class="brand" href="#home">Жеке портфолио</a>
-      <div class="language-switcher" id="language-switcher" role="group" aria-labelledby="language-label" hidden>
+      <div class="language-switcher" id="language-switcher" role="group" aria-labelledby="language-label">
         <span data-i18n="ui.language" id="language-label" class="visually-hidden">Тілді таңдаңыз</span>
         <button data-i18n="language.kk" type="button" data-language="kk" lang="kk" aria-pressed="true">Қазақша</button>
         <button data-i18n="language.ru" type="button" data-language="ru" lang="ru" aria-pressed="false">Русский</button>
         <button data-i18n="language.en" type="button" data-language="en" lang="en" aria-pressed="false">English</button>
       </div>
-      <button type="button" id="menu-toggle" class="menu-toggle" aria-controls="site-nav" aria-expanded="false" hidden>
+      <button type="button" id="menu-toggle" class="menu-toggle" aria-controls="site-nav" aria-expanded="false">
         <span class="menu-icon" aria-hidden="true"></span>
         <span data-i18n="ui.openMenu" id="menu-label">Мәзірді ашу</span>
       </button>

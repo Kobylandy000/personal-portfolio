@@ -45,14 +45,20 @@ ul { margin: 0; }
 .skip-link { position: absolute; z-index: 10; inset: 8px auto auto 8px; max-width: calc(100% - 16px); padding: 12px 16px; color: white; background: var(--primary); transform: translateY(-150%); border-radius: 6px; }
 .skip-link:focus { transform: none; color: white; outline: 3px solid var(--heading); }
 
-/* Header: navigation is visible by default; JS enables mobile disclosure. */
+/* Set the correct header layout before the first paint.
+   Without JavaScript, controls are hidden and native navigation is visible. */
+html:not(.js-layout) .language-switcher,
+html:not(.js-layout) .menu-toggle { display: none; }
+@media (max-width: 1023px) {
+  html.js-layout:not(.ui-ready) #site-nav { display: none; }
+}
 .site-header { background: var(--surface); border-bottom: 1px solid var(--border); }
 .header-layout { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px; padding-block: 16px; }
 .brand { font-weight: 700; color: var(--heading); text-decoration: none; letter-spacing: -0.02em; font-size: 1.125rem; min-height: 44px; display: inline-flex; align-items: center; overflow-wrap: anywhere; }
 .brand:hover { text-decoration: underline; }
 .language-switcher { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; margin-inline-start: auto; }
-.language-switcher button { border: 1px solid var(--control-border); color: var(--heading); background: var(--surface); min-height: 44px; min-width: 44px; padding: 8px 10px; border-radius: 6px; cursor: pointer; font-size: 0.875rem; }
-.language-switcher button[aria-pressed="true"] { background: var(--primary); color: white; border-color: var(--primary); font-weight: 700; }
+.language-switcher button { border: 1px solid var(--control-border); color: var(--heading); background: var(--surface); min-height: 44px; min-width: 44px; padding: 8px 10px; border-radius: 6px; cursor: pointer; font-size: 0.875rem; font-weight: 600; }
+.language-switcher button[aria-pressed="true"] { background: var(--primary); color: white; border-color: var(--primary); }
 .language-switcher button:hover:not([aria-pressed="true"]) { background: var(--tint); }
 .menu-toggle { width: 100%; min-height: 44px; padding: 8px 12px; display: flex; align-items: center; justify-content: center; gap: 10px; color: var(--heading); background: var(--surface); border: 1px solid var(--control-border); border-radius: 6px; cursor: pointer; }
 .menu-toggle:hover { background: var(--tint); }
