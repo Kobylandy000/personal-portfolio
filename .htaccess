@@ -1,0 +1,3 @@
+RewriteEngine On
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://kobylandy-portfolio.42web.io%{REQUEST_URI} [L,R=301]
